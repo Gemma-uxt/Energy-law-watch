@@ -1,5 +1,58 @@
 [
  {
+  "id": "NA-PRC_4CCB740AEF8B4C6EA7330AD274A6F1",
+  "source": "국회",
+  "title": "철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법 일부개정법률안",
+  "proposer": "구자근의원 등 13인",
+  "org": "산업통상자원중소벤처기업위원회",
+  "field": "",
+  "start": "",
+  "end": "2026-12-17",
+  "link": "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_4CCB740AEF8B4C6EA7330AD274A6F1",
+  "bill_id": "PRC_4CCB740AEF8B4C6EA7330AD274A6F1",
+  "body": "제안이유 및 주요내용\n제안이유 및 주요내용\n “대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다.”는 헌법 제1조제2항의 정신에 따르면 법률의 주인은 국민이며, 누구나 이해하기 쉬운 법률을 만드는 것은 국민을 대표하는 입법기관인 국회의 의무라 할 수 있음.\n 그동안 국회 차원에서 어려운 법률용어를 정비하려는 노력이 있었으나, 여전히 법률에 어려운 한자어나 일상생활에서 잘 사용하지 않는 용어가 많이 남아 있어 법률이 국민에게 쉽게 읽히지 않는다는 지적이 있음.\n 이에 개정안은 훈민정음 반포 580주년이자 한글날 기념 100주년을 맞아, 어려운 한자어, 외래어ㆍ외국어, 지나치게 축약된 표현 등 어렵거나 불명확한 법률용어를 알기 쉬운 우리말로 정비함으로써 법률에 대한 국민의 가독성과 접근성을 높이려는 것임(안 제11조제1항제1호 등).",
+  "summary": {
+   "oneline": "철강산업 특별법 내 어려운 한자어 및 용어를 알기 쉬운 우리말로 정비",
+   "reason": "법률에 남아있는 어려운 한자어와 외래어 등을 알기 쉬운 우리말로 정비하여 국민의 가독성과 접근성을 높이려는 것임.",
+   "points": [
+    "어려운 한자어 및 외래어 등 불명확한 법률용어 정비",
+    "법률에 대한 국민의 가독성과 접근성 제고"
+   ],
+   "impact": "법률 용어 정비에 그치므로 에너지 실무에 미치는 영향은 제한적임.",
+   "categories": [
+    "탈탄소·기후",
+    "에너지 일반·효율"
+   ],
+   "who": [
+    "기타"
+   ],
+   "direction": "절차·행정",
+   "relevance": "낮음",
+   "watch": "법률용어 정비 사항이므로 실무상 별도 조치 사항은 없음.",
+   "v": 5
+  },
+  "first_seen": "2026-12-09 15:52",
+  "progress": {
+   "step": 2,
+   "label": "소관위 회부(12/07)",
+   "dead": false,
+   "checked": "2026-12-09"
+  },
+  "status": "진행",
+  "categories": [
+   "탈탄소·기후",
+   "에너지 일반·효율"
+  ],
+  "stage": {
+   "order": 5,
+   "key": "na",
+   "label": "국회 법률안",
+   "speed": "장기·불확실",
+   "note": "상임위·법사위·본회의를 모두 통과해야 하며, 상당수는 대안에 흡수되거나 임기만료로 폐기됨"
+  },
+  "law": "철강산업 경쟁력 강화 및 탄소중립 전환을 위한 특별법"
+ },
+ {
   "id": "NA-PRC_W2X6V0V6U2V1T1B1C4A9B3Z0Z5Y8T6",
   "source": "국회",
   "title": "에너지기본권 보장에 관한 법률안",
@@ -43,7 +96,7 @@
    "step": 2,
    "label": "소관위 회부(12/04)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -97,7 +150,7 @@
    "step": 2,
    "label": "소관위 회부(12/04)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -150,7 +203,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -204,7 +257,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -257,7 +310,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -514,7 +567,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -570,7 +623,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -625,7 +678,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -680,7 +733,7 @@
    "step": 2,
    "label": "소관위 회부(12/01)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -828,7 +881,7 @@
    "step": 2,
    "label": "소관위 회부(11/30)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1044,7 +1097,7 @@
    "step": 2,
    "label": "소관위 회부(11/26)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1098,7 +1151,7 @@
    "step": 2,
    "label": "소관위 회부(11/25)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1150,7 +1203,7 @@
    "step": 2,
    "label": "소관위 회부(11/25)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1252,7 +1305,7 @@
    "step": 2,
    "label": "소관위 회부(11/23)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1304,7 +1357,7 @@
    "step": 2,
    "label": "소관위 회부(11/20)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1359,7 +1412,7 @@
    "step": 2,
    "label": "소관위 회부(11/20)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1415,7 +1468,7 @@
    "step": 2,
    "label": "소관위 회부(11/19)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1567,7 +1620,7 @@
    "step": 2,
    "label": "소관위 회부(11/18)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1621,7 +1674,7 @@
    "step": 2,
    "label": "소관위 회부(11/16)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1676,7 +1729,7 @@
    "step": 2,
    "label": "소관위 회부(11/16)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -1729,7 +1782,7 @@
    "step": 2,
    "label": "소관위 회부(11/17)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "status": "진행",
   "categories": [
@@ -2674,7 +2727,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -2837,7 +2890,7 @@
    "step": 2,
    "label": "소관위 회부(11/12)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "briefed": "2026-11-17"
  },
@@ -2892,7 +2945,7 @@
    "step": 2,
    "label": "소관위 회부(11/13)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -2943,7 +2996,7 @@
    "step": 2,
    "label": "소관위 회부(11/12)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "briefed": "2026-11-17"
  },
@@ -3000,7 +3053,7 @@
    "step": 2,
    "label": "소관위 회부(11/13)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -3108,7 +3161,7 @@
    "step": 2,
    "label": "소관위 회부(11/10)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -3166,7 +3219,7 @@
    "step": 2,
    "label": "소관위 회부(11/09)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -3210,7 +3263,7 @@
    "step": 2,
    "label": "소관위 회부(11/06)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "briefed": "2026-11-17"
  },
@@ -3254,7 +3307,7 @@
    "step": 2,
    "label": "소관위 회부(11/05)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -3298,7 +3351,7 @@
    "step": 2,
    "label": "소관위 회부(11/02)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "briefed": "2026-11-17"
  },
@@ -3341,7 +3394,7 @@
    "step": 2,
    "label": "소관위 회부(10/30)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "briefed": "2026-11-17"
  },
@@ -3383,7 +3436,7 @@
    "step": 2,
    "label": "소관위 회부(10/30)",
    "dead": false,
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -3441,7 +3494,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -3493,7 +3546,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  },
  {
@@ -3549,7 +3602,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  }
 ]
