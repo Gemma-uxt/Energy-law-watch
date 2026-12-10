@@ -84,7 +84,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -144,7 +144,7 @@
    "step": 2,
    "label": "소관위 회부(12/04)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -198,7 +198,7 @@
    "step": 2,
    "label": "소관위 회부(12/04)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -251,7 +251,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -305,7 +305,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -358,7 +358,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -615,7 +615,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -671,7 +671,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -726,7 +726,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -781,7 +781,7 @@
    "step": 2,
    "label": "소관위 회부(12/01)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -929,7 +929,7 @@
    "step": 2,
    "label": "소관위 회부(11/30)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1104,7 +1104,14 @@
    "note": "국회를 거치지 않고 부처가 확정해 발령하는 행정규칙"
   },
   "law": "전기저장시설의 화재안전기술기준(NFTC 607)",
-  "briefed": "2026-12-01"
+  "briefed": "2026-12-01",
+  "promul": {
+   "done": false,
+   "ancYd": "",
+   "efYd": "",
+   "no": "",
+   "checked": "2026-12-11"
+  }
  },
  {
   "id": "NA-PRC_1154AD77F0F747F2AEF6DFCB175981",
@@ -1145,7 +1152,7 @@
    "step": 2,
    "label": "소관위 회부(11/26)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1199,7 +1206,7 @@
    "step": 2,
    "label": "소관위 회부(11/25)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1251,7 +1258,7 @@
    "step": 2,
    "label": "소관위 회부(11/25)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1353,7 +1360,7 @@
    "step": 2,
    "label": "소관위 회부(11/23)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1405,7 +1412,7 @@
    "step": 2,
    "label": "소관위 회부(11/20)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1460,7 +1467,7 @@
    "step": 2,
    "label": "소관위 회부(11/20)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1516,7 +1523,7 @@
    "step": 2,
    "label": "소관위 회부(11/19)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1579,7 +1586,14 @@
    "note": "국회를 거치지 않고 부처가 확정해 발령하는 행정규칙"
   },
   "law": "열공급시설의 검사기준",
-  "briefed": "2026-11-24"
+  "briefed": "2026-11-24",
+  "promul": {
+   "done": false,
+   "ancYd": "",
+   "efYd": "",
+   "no": "",
+   "checked": "2026-12-11"
+  }
  },
  {
   "id": "ADM-47760",
@@ -1632,7 +1646,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -1675,7 +1689,7 @@
    "step": 2,
    "label": "소관위 회부(11/18)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1729,7 +1743,7 @@
    "step": 2,
    "label": "소관위 회부(11/16)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1784,7 +1798,7 @@
    "step": 2,
    "label": "소관위 회부(11/16)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -1837,7 +1851,7 @@
    "step": 2,
    "label": "소관위 회부(11/17)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "status": "진행",
   "categories": [
@@ -2945,7 +2959,7 @@
    "step": 2,
    "label": "소관위 회부(11/12)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "briefed": "2026-11-17"
  },
@@ -3000,7 +3014,7 @@
    "step": 2,
    "label": "소관위 회부(11/13)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3051,7 +3065,7 @@
    "step": 2,
    "label": "소관위 회부(11/12)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "briefed": "2026-11-17"
  },
@@ -3108,7 +3122,7 @@
    "step": 2,
    "label": "소관위 회부(11/13)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3216,7 +3230,7 @@
    "step": 2,
    "label": "소관위 회부(11/10)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3274,7 +3288,7 @@
    "step": 2,
    "label": "소관위 회부(11/09)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3318,7 +3332,7 @@
    "step": 2,
    "label": "소관위 회부(11/06)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "briefed": "2026-11-17"
  },
@@ -3362,7 +3376,7 @@
    "step": 2,
    "label": "소관위 회부(11/05)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3406,7 +3420,7 @@
    "step": 2,
    "label": "소관위 회부(11/02)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "briefed": "2026-11-17"
  },
@@ -3449,7 +3463,7 @@
    "step": 2,
    "label": "소관위 회부(10/30)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "briefed": "2026-11-17"
  },
@@ -3491,7 +3505,7 @@
    "step": 2,
    "label": "소관위 회부(10/30)",
    "dead": false,
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3549,7 +3563,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3601,7 +3615,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  },
  {
@@ -3657,7 +3671,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  }
 ]
