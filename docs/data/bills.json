@@ -1,5 +1,49 @@
 [
  {
+  "id": "ADM-48044",
+  "source": "행정규칙",
+  "title": "공공부문 온실가스 목표관리 운영 등에 관한 지침 일부개정안 행정예고",
+  "proposer": "기후에너지환경부",
+  "org": "지침",
+  "field": "제2026-1156호",
+  "start": "2026. 12. 28.",
+  "end": "2027. 1. 7.",
+  "link": "https://opinion.lawmaking.go.kr/gcom/admpp/48044?announceType=TYPE6&mappingAdmRulSeq=2000000334300",
+  "body": "주요 내용을 국민에게 미리 알려 의견을 수렴하고자 「행정절차법」제46조에 따라 다음과 같이 공고합니다.\n2026년 12월 28일\n기후에너지환경부장관\n공공부문 온실가스 목표관리 운영 등에 관한 지침 일부개정안 행정예고\n1. 개정이유\n매년 공표되는 전력배출계수를 반영하여 연도별 이행실적을 관리하고, 지구온난화지수(GWP)를 국제 표준에 맞게 현행화하려는 것임\n2. 주요내용\n가. [별표4] 온실가스 배출량 등의 산정방법(제7조 제2항 관련)\n- 국가 전력배출계수 갱신 주기가 단축됨에 따라, 매년 갱신되는 전력배출계수를 사용하여 이행실적 보고\n- IPCC 가이드라인 및 평가보고서를 인용하여 지구온난화지수(GWP) 현행화(CH4 21, N2O 310)\n3.",
+  "summary": {
+   "oneline": "공공부문 온실가스 목표관리 지침 개정으로 매년 갱신되는 전력배출계수 반영 및 지구온난화지수를 현행화함",
+   "reason": "매년 공표되는 전력배출계수를 반영하여 연도별 이행실적을 관리하고, 지구온난화지수(GWP)를 국제 표준에 맞게 현행화하려는 것임.",
+   "points": [
+    "매년 갱신되는 국가 전력배출계수를 사용하여 온실가스 이행실적 보고",
+    "IPCC 가이드라인 및 평가보고서를 인용하여 지구온난화지수(GWP) 현행화 (메탄 21, 아산화질소 310)"
+   ],
+   "impact": "공공기관은 매년 갱신되는 전력배출계수와 최신 지구온난화지수를 적용하여 온실가스 배출량 산정 및 이행실적을 관리해야 함.",
+   "categories": [
+    "탈탄소·기후"
+   ],
+   "who": [
+    "정부·공공기관"
+   ],
+   "direction": "시장제도 변경",
+   "relevance": "보통",
+   "watch": "공공기관 실무자는 개정된 전력배출계수와 지구온난화지수 기준에 맞춰 온실가스 배출량 산정 및 이행실적 보고 체계를 정비해야 합니다.",
+   "v": 5
+  },
+  "first_seen": "2026-12-28 11:12",
+  "status": "진행",
+  "categories": [
+   "탈탄소·기후"
+  ],
+  "stage": {
+   "order": 2,
+   "key": "adm",
+   "label": "고시·훈령 등",
+   "speed": "가장 빠름(수주~수개월)",
+   "note": "국회를 거치지 않고 부처가 확정해 발령하는 행정규칙"
+  },
+  "law": "공공부문 온실가스 목표관리 운영 등에 관한 지침"
+ },
+ {
   "id": "NA-PRC_8F643783FB344D5A8A0579ABA520B8",
   "source": "국회",
   "title": "석유 및 석유대체연료 사업법 일부개정법률안",
@@ -37,7 +81,7 @@
    "step": 2,
    "label": "소관위 회부(12/23)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -88,7 +132,7 @@
    "step": 2,
    "label": "소관위 회부(12/23)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -143,7 +187,7 @@
    "step": 2,
    "label": "소관위 회부(12/22)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -523,7 +567,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -563,7 +607,7 @@
    "step": 2,
    "label": "소관위 회부(12/14)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -616,7 +660,7 @@
    "step": 2,
    "label": "소관위 회부(12/11)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -671,7 +715,7 @@
    "step": 2,
    "label": "소관위 회부(12/14)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -726,7 +770,7 @@
    "step": 2,
    "label": "소관위 회부(12/11)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -780,7 +824,7 @@
    "step": 2,
    "label": "소관위 회부(12/14)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -835,7 +879,7 @@
    "step": 2,
    "label": "소관위 회부(12/16)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -942,7 +986,7 @@
    "step": 2,
    "label": "소관위 회부(12/11)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -995,7 +1039,7 @@
    "step": 2,
    "label": "소관위 회부(12/11)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1430,7 +1474,7 @@
    "step": 2,
    "label": "소관위 회부(12/10)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1485,7 +1529,7 @@
    "step": 2,
    "label": "소관위 회부(12/10)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1554,7 +1598,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -1594,7 +1638,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1655,7 +1699,7 @@
    "step": 2,
    "label": "소관위 회부(12/04)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1709,7 +1753,7 @@
    "step": 2,
    "label": "소관위 회부(12/04)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1762,7 +1806,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1816,7 +1860,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1869,7 +1913,7 @@
    "step": 2,
    "label": "소관위 회부(12/07)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -1933,7 +1977,14 @@
    "note": "국회를 거치지 않고 부처가 확정해 발령하는 행정규칙"
   },
   "law": "해상풍력발전위원회 및 실무위원회 운영세칙",
-  "briefed": "2026-12-08"
+  "briefed": "2026-12-08",
+  "promul": {
+   "done": false,
+   "ancYd": "",
+   "efYd": "",
+   "no": "",
+   "checked": "2026-12-28"
+  }
  },
  {
   "id": "MIN-6b957c52cd8e",
@@ -1985,7 +2036,14 @@
    "note": "국회를 거치지 않고 부처가 확정해 발령하는 행정규칙"
   },
   "law": "해상풍력 집적화단지의 발전지구 지정기준 및 절차에 관한 규정",
-  "briefed": "2026-12-08"
+  "briefed": "2026-12-08",
+  "promul": {
+   "done": false,
+   "ancYd": "",
+   "efYd": "",
+   "no": "",
+   "checked": "2026-12-28"
+  }
  },
  {
   "id": "MIN-3f2a040b54b3",
@@ -2036,7 +2094,14 @@
    "note": "국회를 거치지 않고 부처가 확정해 발령하는 행정규칙"
   },
   "law": "기존사업자의 해상풍력발전사업자 선정기준 및 절차에 관한 규정",
-  "briefed": "2026-12-08"
+  "briefed": "2026-12-08",
+  "promul": {
+   "done": false,
+   "ancYd": "",
+   "efYd": "",
+   "no": "",
+   "checked": "2026-12-28"
+  }
  },
  {
   "id": "MIN-d461ba738684",
@@ -2086,7 +2151,14 @@
    "note": "국회를 거치지 않고 부처가 확정해 발령하는 행정규칙"
   },
   "law": "해상풍력발전 보급 촉진을 위한 지원 등에 관한 규정",
-  "briefed": "2026-12-08"
+  "briefed": "2026-12-08",
+  "promul": {
+   "done": false,
+   "ancYd": "",
+   "efYd": "",
+   "no": "",
+   "checked": "2026-12-28"
+  }
  },
  {
   "id": "NA-PRC_2D9ECC462A0E428C9CE76EF7F2B1CD",
@@ -2126,7 +2198,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2182,7 +2254,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2237,7 +2309,7 @@
    "step": 2,
    "label": "소관위 회부(12/03)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2292,7 +2364,7 @@
    "step": 2,
    "label": "소관위 회부(12/01)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2359,7 +2431,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -2414,7 +2486,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -2454,7 +2526,7 @@
    "step": 2,
    "label": "소관위 회부(11/30)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2635,7 +2707,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -2677,7 +2749,7 @@
    "step": 2,
    "label": "소관위 회부(11/26)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2731,7 +2803,7 @@
    "step": 2,
    "label": "소관위 회부(11/25)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2783,7 +2855,7 @@
    "step": 2,
    "label": "소관위 회부(11/25)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2853,7 +2925,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -2892,7 +2964,7 @@
    "step": 2,
    "label": "소관위 회부(11/23)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2944,7 +3016,7 @@
    "step": 2,
    "label": "소관위 회부(11/20)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -2999,7 +3071,7 @@
    "step": 2,
    "label": "소관위 회부(11/20)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -3055,7 +3127,7 @@
    "step": 2,
    "label": "소관위 회부(11/19)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -3124,7 +3196,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -3178,7 +3250,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -3221,7 +3293,7 @@
    "step": 2,
    "label": "소관위 회부(11/18)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -3275,7 +3347,7 @@
    "step": 2,
    "label": "소관위 회부(11/16)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -3330,7 +3402,7 @@
    "step": 2,
    "label": "소관위 회부(11/16)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -3383,7 +3455,7 @@
    "step": 2,
    "label": "소관위 회부(11/17)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "status": "진행",
   "categories": [
@@ -4491,7 +4563,7 @@
    "step": 2,
    "label": "소관위 회부(11/12)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "briefed": "2026-11-17"
  },
@@ -4546,7 +4618,7 @@
    "step": 2,
    "label": "소관위 회부(11/13)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -4597,7 +4669,7 @@
    "step": 2,
    "label": "소관위 회부(11/12)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "briefed": "2026-11-17"
  },
@@ -4654,7 +4726,7 @@
    "step": 2,
    "label": "소관위 회부(11/13)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -4762,7 +4834,7 @@
    "step": 2,
    "label": "소관위 회부(11/10)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -4820,7 +4892,7 @@
    "step": 2,
    "label": "소관위 회부(11/09)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -4864,7 +4936,7 @@
    "step": 2,
    "label": "소관위 회부(11/06)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "briefed": "2026-11-17"
  },
@@ -4908,7 +4980,7 @@
    "step": 2,
    "label": "소관위 회부(11/05)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -4952,7 +5024,7 @@
    "step": 2,
    "label": "소관위 회부(11/02)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "briefed": "2026-11-17"
  },
@@ -4995,7 +5067,7 @@
    "step": 2,
    "label": "소관위 회부(10/30)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "briefed": "2026-11-17"
  },
@@ -5037,7 +5109,7 @@
    "step": 2,
    "label": "소관위 회부(10/30)",
    "dead": false,
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -5095,7 +5167,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -5147,7 +5219,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  {
@@ -5203,7 +5275,7 @@
    "ancYd": "",
    "efYd": "",
    "no": "",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  }
 ]
